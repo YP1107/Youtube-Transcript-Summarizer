@@ -1,0 +1,1 @@
+An AI-powered YouTube Transcript Summarizer that extracts video transcripts and generates concise, meaningful summaries using Natural Language Processing (NLP). Designed to help users quickly understand key information from lengthy YouTube videos, saving time and improving learning efficiency.
